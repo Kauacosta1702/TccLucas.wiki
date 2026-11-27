@@ -1,6 +1,6 @@
 #  Fases, Destinos e Receitas
 
-** Home** | [ Codigo](Codificação) | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
+[ Home](Home)  | [ Codigo](Codificação) | [ ** Fases** | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 
 
 ---

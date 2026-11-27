@@ -1,6 +1,6 @@
 #  Personagens
 
-[ Home](Home) | [ Fases e Receitas](Fases) | ** Personagens** | [ Mecânicas e Sistemas](Mecanicas)
+** Home** | [ Codigo](Codificação) | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 
 ---
 

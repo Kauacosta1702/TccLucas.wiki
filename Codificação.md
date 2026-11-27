@@ -1,6 +1,6 @@
 # Codificação
 
-Guia resumido dos sistemas principais que fazem o jogo funcionar na Unity 6.
+** Home** | [ Codigo](Codificação) | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 
 ---
 

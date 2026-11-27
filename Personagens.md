@@ -22,8 +22,8 @@
 
 | Personagem | País / Cidade | Idade | Papel na História |
 | :--- | :--- | :--- | :--- |
-| **Elena** | 🇵🇪 Peru (Lima) | 70 anos | Cozinheira talentosa de uma barraca de feira e antiga amiga de Tito. Dá a Lucas sua primeira experiência cozinhando profissionalmente na viagem. |
-| **Camille** | 🇨🇦 Canadá (Toronto) | 28 anos | Chef e dona de um restaurante vegano retrô. Representa a independência de Lucas ao criar suas próprias amizades e memórias fora do roteiro do avô. |
-| **Matteo** | 🇮🇹 Itália (Veneza) | 19 anos | Estudante de artes cênicas e garçom na trattoria da família Ferrari. Acompanha a viagem de Lucas pelas redes sociais e o convida para assumir as pizzas vegetarianas. |
-| **Priya** | 🇮🇳 Índia (Jaipur) | 30 anos | Socióloga e fundadora de uma ONG e cozinha comunitária vegana. Ensina a Lucas o impacto ético e sustentável do veganismo, inspirando a mudança definitiva no restaurante da família. |
-| **Hassan** | 🇲🇦 Marrocos (Marrakesh) | 84 anos | Dono de restaurante e grande amigo de Tito na juventude. Acolhe Lucas em sua casa e o desafia a criar um prato em homenagem ao avô. |
+| **Elena** | Peru (Lima) | 70 anos | Cozinheira talentosa de uma barraca de feira e antiga amiga de Tito. Dá a Lucas sua primeira experiência cozinhando profissionalmente na viagem. |
+| **Camille** | Canadá (Toronto) | 28 anos | Chef e dona de um restaurante vegano retrô. Representa a independência de Lucas ao criar suas próprias amizades e memórias fora do roteiro do avô. |
+| **Matteo** | Itália (Veneza) | 19 anos | Estudante de artes cênicas e garçom na trattoria da família Ferrari. Acompanha a viagem de Lucas pelas redes sociais e o convida para assumir as pizzas vegetarianas. |
+| **Priya** | Índia (Jaipur) | 30 anos | Socióloga e fundadora de uma ONG e cozinha comunitária vegana. Ensina a Lucas o impacto ético e sustentável do veganismo, inspirando a mudança definitiva no restaurante da família. |
+| **Hassan** | Marrocos (Marrakesh) | 84 anos | Dono de restaurante e grande amigo de Tito na juventude. Acolhe Lucas em sua casa e o desafia a criar um prato em homenagem ao avô. |

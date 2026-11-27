@@ -27,6 +27,7 @@ Na história, acompanhamos **Lucas**, um jovem de 20 anos apaixonado por cozinha
 ---
 
 ##  Navegação
+* **[ Codigo](Codificação):** Conheça como ocorreu a codificação e aparte do back-end do jogo
 * **[ Fases e Receitas](Fases):** Conheça os cinco destinos internacionais (Peru, Canadá, Itália, Índia e Marrocos) e os ingredientes de cada prato.
 * **[ Personagens](Personagens):** Saiba mais sobre Lucas, Tito e os amigos chefs que ajudam nessa jornada.
 * **[ Mecânicas e Sistemas](Mecanicas):** Entenda os controles, o minigame de cozinha, o Diário de Tito e a arquitetura técnica em Unity.

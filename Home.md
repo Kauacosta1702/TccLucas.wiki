@@ -1,6 +1,6 @@
 #  Bico de Tucano: O Legado de Tito — Wiki Oficial
 
-** Home** | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
+** Home** | [ Codigo](Codificação) | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 
 ---
 

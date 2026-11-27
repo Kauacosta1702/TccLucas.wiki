@@ -1,6 +1,6 @@
 #  Fases, Destinos e Receitas
 
-[ Home](Home) | ** Fases e Receitas** | [ Personagens](Personagens) | [⚙️ Mecânicas e Sistemas](Mecanicas)
+[ Home](Home) | ** Fases e Receitas** | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 
 ---
 

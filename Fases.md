@@ -8,7 +8,7 @@ A jornada de Lucas começa no restaurante da família no Brasil (onde ele encont
 
 ---
 
-## 🇵🇪 Fase 1: Peru (Lima)
+## Fase 1: Peru (Lima)
 * **Subtítulo:** Ceviche com Elena
 * **Ambiente:** Rua histórica de pedra durante um festival cultural colorido, com barracas de feira e música local de cordas.
 * **Objetivo:** Encontrar a barraca de **Elena** (velha amiga de Tito) e ajudá-la a adaptar seu famoso ceviche para um cliente vegetariano.
@@ -32,7 +32,7 @@ A jornada de Lucas começa no restaurante da família no Brasil (onde ele encont
 
 ---
 
-## 🇨🇦 Fase 2: Canadá (Toronto)
+## Fase 2: Canadá (Toronto)
 * **Subtítulo:** Nanaimo Bar
 * **Ambiente:** Metrópole moderna e agitada com prédios altos, abrigando o restaurante aconchegante de **Camille** com estética retrô dos anos 1980.
 * **Objetivo:** Conhecer Camille e ajudá-la a preparar uma sobremesa clássica canadense em versão vegana para um evento corporativo.
@@ -56,7 +56,7 @@ A jornada de Lucas começa no restaurante da família no Brasil (onde ele encont
 
 ---
 
-## 🇮🇹 Fase 3: Itália (Veneza)
+## Fase 3: Itália (Veneza)
 * **Subtítulo:** Pizza Vegana
 * **Ambiente:** Ruas estreitas clássicas, canais e a tradicional *Trattoria da Família Ferrari*, com iluminação quente à noite.
 * **Objetivo:** Atender ao convite de **Matteo** para assumir o preparo das opções vegetarianas/veganas da trattoria em uma noite movimentada.
@@ -78,7 +78,7 @@ A jornada de Lucas começa no restaurante da família no Brasil (onde ele encont
 
 ---
 
-## 🇮🇳 Fase 4: Índia (Jaipur)
+## Fase 4: Índia (Jaipur)
 * **Subtítulo:** Chana Masala
 * **Ambiente:** Feira de rua vibrante cheia de especiarias, cores intensas e a pousada/cozinha comunitária mantida por uma ONG local.
 * **Objetivo:** Ajudar **Priya** na cozinha comunitária vegana que distribui refeições para pessoas em situação de vulnerabilidade, momento em que Lucas tem a epifania de tornar o restaurante da família 100% vegano.
@@ -103,7 +103,7 @@ A jornada de Lucas começa no restaurante da família no Brasil (onde ele encont
 
 ---
 
-## 🇲🇦 Fase 5: Marrocos (Marrakesh)
+## Fase 5: Marrocos (Marrakesh)
 * **Subtítulo:** Zaalouk
 * **Ambiente:** Vielas antigas, mercados movimentados, construções em azul e branco e o restaurante familiar de **Hassan**.
 * **Objetivo:** Encontrar Hassan (velho amigo de Tito) e criar um prato autoral para entrar no cardápio do restaurante em homenagem ao avô.

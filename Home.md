@@ -1,7 +1,5 @@
 #  Bico de Tucano: O Legado de Tito — Wiki Oficial
 
-> *"Comer bem é um ato de memória."*
-
 ** Home** | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 
 ---

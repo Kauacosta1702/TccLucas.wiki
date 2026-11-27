@@ -1,6 +1,6 @@
 #  Mecânicas e Sistemas de Jogo
 
-[ Home](Home) | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | ** Mecânicas e Sistemas**
+** Home** | [ Codigo](Codificação) | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 
 ---
 

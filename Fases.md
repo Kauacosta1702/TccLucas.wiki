@@ -1,7 +1,6 @@
 #  Fases, Destinos e Receitas
 
-[ Home](Home) | ** Fases e Receitas** | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
-
+** Home** | [ Codigo](Codificação) | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 ---
 
 A jornada de Lucas começa no restaurante da família no Brasil (onde ele encontra o *Diário de Tito* no sótão) e passa por **cinco países**, retornando ao Brasil na reinauguração do restaurante vegano **Bico de Tucano**.

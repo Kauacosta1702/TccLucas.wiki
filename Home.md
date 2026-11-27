@@ -1,8 +1,8 @@
-# 🦜 Bico de Tucano: O Legado de Tito — Wiki Oficial
+#  Bico de Tucano: O Legado de Tito — Wiki Oficial
 
 > *"Comer bem é um ato de memória."*
 
-**🏠 Home** | [🗺️ Fases e Receitas](Fases) | [👥 Personagens](Personagens) | [⚙️ Mecânicas e Sistemas](Mecanicas)
+** Home** | [ Fases e Receitas](Fases) | [ Personagens](Personagens) | [ Mecânicas e Sistemas](Mecanicas)
 
 ---
 
@@ -28,14 +28,14 @@ Na história, acompanhamos **Lucas**, um jovem de 20 anos apaixonado por cozinha
 
 ---
 
-## 🗂️ Navegação Rápida
-* **[🗺️ Fases e Receitas](Fases):** Conheça os cinco destinos internacionais (Peru, Canadá, Itália, Índia e Marrocos) e os ingredientes de cada prato.
-* **[👥 Personagens](Personagens):** Saiba mais sobre Lucas, Tito e os amigos chefs que ajudam nessa jornada.
-* **[⚙️ Mecânicas e Sistemas](Mecanicas):** Entenda os controles, o minigame de cozinha, o Diário de Tito e a arquitetura técnica em Unity.
+##  Navegação Rápida
+* **[ Fases e Receitas](Fases):** Conheça os cinco destinos internacionais (Peru, Canadá, Itália, Índia e Marrocos) e os ingredientes de cada prato.
+* **[ Personagens](Personagens):** Saiba mais sobre Lucas, Tito e os amigos chefs que ajudam nessa jornada.
+* **[ Mecânicas e Sistemas](Mecanicas):** Entenda os controles, o minigame de cozinha, o Diário de Tito e a arquitetura técnica em Unity.
 
 ---
 
-## 👨‍💻 Equipe de Desenvolvimento
+##  Equipe de Desenvolvimento
 * **Kauã Costa:** Programador Principal do Jogo
 * **Lucas Nazareno:** Programador Principal (Mobile) e Programador Secundário do Jogo
 * **Bruna Bueno:** Roteirista, Documentação Geral e Programadora Secundária (Mobile)
